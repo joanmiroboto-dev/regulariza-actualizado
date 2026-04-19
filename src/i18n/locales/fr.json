@@ -1,0 +1,151 @@
+{
+  "app": {
+    "title": "Régularisation Espagne 2026",
+    "subtitle": "Assistant d'évaluation d'éligibilité"
+  },
+  "home": {
+    "welcome": "Bienvenue dans l'Assistant de Régularisation",
+    "description": "Cet outil vous aidera à évaluer si vous remplissez les conditions pour la Régularisation Extraordinaire 2026 en Espagne.",
+    "selectLanguage": "Sélectionnez votre langue",
+    "startButton": "Commencer l'évaluation",
+    "disclaimer": "Cet outil est SEULEMENT à titre informatif.",
+    "privacy": "Nous ne collectons aucune donnée personnelle identifiable."
+  },
+  "wizard": {
+    "title": "Évaluation d'éligibilité",
+    "progress": "Étape {{current}} sur {{total}}",
+    "next": "Suivant",
+    "back": "Retour",
+    "yes": "Oui",
+    "no": "Non",
+    "q1": {
+      "title": "Date d'arrivée en Espagne",
+      "question": "Êtes-vous arrivé(e) en Espagne avant le 31 décembre 2025 ?",
+      "help": "Pour être éligible, vous devez être arrivé(e) en Espagne avant cette date."
+    },
+    "q2": {
+      "title": "Résidence continue",
+      "question": "Avez-vous résidé de manière continue en Espagne pendant au moins 5 mois avant de déposer votre demande ?",
+      "help": "Une résidence continue minimale de 5 mois est requise."
+    },
+    "q3": {
+      "title": "Casier judiciaire",
+      "question": "Avez-vous un casier judiciaire vierge en Espagne et dans vos pays de résidence des 5 dernières années ?",
+      "help": "Vous ne devez pas avoir de casier judiciaire pour être éligible."
+    },
+    "q4": {
+      "title": "Demande d'asile",
+      "question": "Êtes-vous demandeur d'asile avec une demande déposée avant le 31 décembre 2025 ?",
+      "help": "Si vous êtes demandeur d'asile, votre demande doit avoir été déposée avant cette date. Si vous n'êtes pas demandeur d'asile, sélectionnez 'Non applicable'.",
+      "notApplicable": "Non applicable"
+    }
+  },
+  "results": {
+    "title": "Résultat de votre évaluation",
+    "eligible": "Vous remplissez les conditions de base",
+    "eligibleDesc": "D'après vos réponses, vous semblez remplir les conditions de base pour la Régularisation Extraordinaire 2026.",
+    "notEligible": "Vous ne remplissez pas les conditions",
+    "notEligibleDesc": "D'après vos réponses, il est possible que vous ne remplissiez pas certaines conditions de base. Nous vous recommandons de consulter une ONG ou une entité qui peut vous aider.\nPAYER QUELQU'UN NE VOUS GARANTIRA PAS DE RÉPONDRE AUX EXIGENCES\n ",
+    "review": "Révision professionnelle nécessaire",
+    "reviewDesc": "Votre situation peut nécessiter un examen plus détaillé par un professionnel juridique.",
+    "viewChecklist": "Voir les documents requis",
+    "viewCalendar": "Voir les dates et délais clés",
+    "restart": "Recommencer"
+  },
+  "checklist": {
+    "title": "Documents requis",
+    "subtitle": "Cochez les documents que vous avez déjà préparés",
+    "doc1": {
+      "name": "Passeport valide, titre de voyage ou certificat d'inscription",
+      "detail": "Un document d'identité valide et en cours de validité."
+    },
+    "doc2": {
+      "name": "Certificat de casier judiciaire",
+      "detail": "Doit être légalisé ou apostillé. D'Espagne et des pays de résidence des 5 dernières années."
+    },
+    "doc3": {
+      "name": "Preuves de résidence en Espagne",
+      "detail": "Certificat d'inscription municipale, rendez-vous médicaux, contrats, factures ou autres documents prouvant votre séjour."
+    },
+    "doc4": {
+      "name": "Demande d'asile (le cas échéant)",
+      "detail": "Documentation prouvant la demande de protection internationale déposée avant le 31/12/2025."
+    },
+    "saved": "Progrès sauvegardé",
+    "officialDoc": {
+      "title": "Document officiel — Fiche d'information 28 bis",
+      "description": "Fiche d'information officielle sur l'autorisation de résidence par arraigo pour les demandeurs de protection internationale (Disposition Additionnelle 20 du RD 1155/2024). Inclut les exigences, la documentation requise, la procédure et les délais.",
+      "download": "Télécharger le PDF"
+    },
+    "officialForm": {
+      "title": "Formulaire officiel EX-31 (modifiable)",
+      "description": "Formulaire officiel de demande EX-31 pour l'autorisation de résidence pour circonstances exceptionnelles pour arraigo (demandeurs de protection internationale, DA 20). PDF modifiable qui doit être rempli et signé avant de soumettre la demande.",
+      "download": "Télécharger le formulaire"
+    },
+    "officialFormEx32": {
+      "title": "Formulaire officiel EX-32 (arraigo extraordinaire)",
+      "description": "Formulaire officiel de demande EX-32 pour l'autorisation de résidence pour circonstances exceptionnelles pour arraigo extraordinaire (Disposition Additionnelle 21 du RD 1155/2024). Remplissez-le et signez-le avant de soumettre la demande.",
+      "download": "Télécharger le formulaire"
+    }
+  },
+  "calendar": {
+    "title": "Dates clés et délais",
+    "subtitle": "Gardez ces dates importantes à l'esprit",
+    "date1": {
+      "date": "16 avril 2026",
+      "title": "Début de la soumission en ligne",
+      "desc": "La période de dépôt des demandes en ligne s'ouvre."
+    },
+    "date2": {
+      "date": "20 avril 2026",
+      "title": "Début des rendez-vous en personne",
+      "desc": "Les rendez-vous en personne dans les bureaux commencent."
+    },
+    "date3": {
+      "date": "30 juin 2026",
+      "title": "Date limite de candidature",
+      "desc": "Dernier jour pour soumettre votre demande. N'attendez pas le dernier moment !"
+    },
+    "appointmentLink": "Prendre rendez-vous",
+    "appointmentInfo": "Visitez le site du Ministère de l'Inclusion, de la Sécurité Sociale et des Migrations pour prendre rendez-vous.",
+    "warning": "⚠️ Les délais sont stricts. Préparez vos documents à l'avance."
+  },
+  "nav": {
+    "home": "Accueil",
+    "wizard": "Évaluation",
+    "checklist": "Documents",
+    "calendar": "Délais",
+    "resources": "Ressources"
+  },
+  "resources": {
+    "title": "Ressources d'aide",
+    "description": "Vidéos et documents d'information sur la Régularisation Extraordinaire 2026.",
+    "videoTitle": "Vidéo d'information",
+    "videoDescription": "Vidéo explicative sur le processus de régularisation."
+  },
+  "appointment": {
+    "title": "Demander rendez-vous via formulaire",
+    "description": "Étapes de base pour demander votre rendez-vous et présenter les documents de la Régularisation Extraordinaire 2026.",
+    "step1": {
+      "title": "1. Téléchargez le formulaire officiel",
+      "description": "Téléchargez le formulaire EX-31 (demandeurs de protection internationale, DA 20) ou EX-32 (arraigo extraordinaire, DA 21) depuis la section Documents."
+    },
+    "step2": {
+      "title": "2. Remplissez et signez le formulaire",
+      "description": "Complétez tous les champs du PDF modifiable, vérifiez que vos données personnelles correspondent à votre passeport et signez le document."
+    },
+    "step3": {
+      "title": "3. Demandez votre rendez-vous",
+      "description": "Prenez rendez-vous en personne dans les bureaux habilités (Étrangers, Poste, Sécurité Sociale) ou en ligne via le site électronique du Ministère (Mercurio)."
+    },
+    "step4": {
+      "title": "4. Présentez les documents",
+      "description": "Présentez-vous à votre rendez-vous avec le formulaire signé, copie et original de votre passeport, certificat de casier judiciaire, justificatif du paiement de la taxe (formulaire 790 code 052) et autres documents requis."
+    },
+    "warning": "Rappel : le délai pour soumettre la demande se termine le 30 juin 2026. Préparez vos documents à l'avance."
+  },
+  "common": {
+    "back": "Retour",
+    "resources": "Ressources"
+  }
+}

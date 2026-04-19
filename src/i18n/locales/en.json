@@ -1,0 +1,182 @@
+{
+  "app": {
+    "title": "Spain Regularization 2026 (RD 316/2026)",
+    "subtitle": "Eligibility Assessment Assistant"
+  },
+  "home": {
+    "welcome": "Welcome to the Regularization Assistant",
+    "description": "This tool will help you assess whether you meet the requirements for Spain's Extraordinary Regularization 2026.",
+    "selectLanguage": "Select your language",
+    "startButton": "Start Assessment",
+    "disclaimer": "This tool is for informational purposes ONLY.",
+    "privacy": "We do not collect personally identifiable data."
+  },
+  "wizard": {
+    "title": "Eligibility Assessment",
+    "progress": "Step {{current}} of {{total}}",
+    "next": "Next",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No",
+    "q1": {
+      "title": "Arrival Date in Spain",
+      "question": "Did you arrive in Spain before December 31, 2025?",
+      "help": "To be eligible, you must have arrived in Spain before this date."
+    },
+    "q2": {
+      "title": "Continuous Residence",
+      "question": "Have you lived continuously in Spain for at least 5 months before filing your application?",
+      "help": "A minimum continuous residence of 5 months is required."
+    },
+    "q3": {
+      "title": "Criminal Record",
+      "question": "Do you have a clean criminal record in Spain and in your countries of residence for the last 5 years?",
+      "help": "You must not have a criminal record to be eligible."
+    },
+    "q4": {
+      "title": "Asylum Application",
+      "question": "Are you an asylum seeker with an application filed before December 31, 2025?",
+      "help": "If you are an asylum seeker, your application must have been filed before this date. If you are not an asylum seeker, select 'Not applicable'.",
+      "notApplicable": "Not applicable"
+    }
+  },
+  "results": {
+    "title": "Your Assessment Result",
+    "eligible": "You meet the basic requirements",
+    "eligibleDesc": "Based on your answers, you appear to meet the basic requirements for the Extraordinary Regularization 2026.",
+    "notEligible": "You do not meet the requirements",
+    "notEligibleDesc": "Based on your answers, you may not meet some of the basic requirements. We recommend consulting with an NGO or an entity that can help you.\nPAYING SOMEONE WILL NOT ENSURE YOU MEET THE REQUIREMENTS\n ",
+    "review": "Professional review required",
+    "reviewDesc": "Your situation may require a more detailed review by a legal professional.",
+    "viewChecklist": "View required documents",
+    "viewCalendar": "View key dates and deadlines",
+    "restart": "Start over"
+  },
+  "checklist": {
+    "title": "Required Documents",
+    "subtitle": "Check off the documents you already have ready",
+    "doc1": {
+      "name": "Valid passport, travel document, or registration certificate",
+      "detail": "A valid and current identity document."
+    },
+    "doc2": {
+      "name": "Criminal record certificate",
+      "detail": "Must be legalized or apostilled. From Spain and from countries of residence in the last 5 years."
+    },
+    "doc3": {
+      "name": "Proof of residence in Spain",
+      "detail": "Municipal registration certificate, medical appointments, contracts, bills, or other documents proving your stay."
+    },
+    "doc4": {
+      "name": "Asylum application (if applicable)",
+      "detail": "Documentation proving the international protection application filed before 12/31/2025."
+    },
+    "saved": "Progress saved",
+    "officialDoc": {
+      "title": "Official document — Information sheet 28 bis",
+      "description": "Official information sheet on the residence authorization for arraigo for international protection applicants (Additional Provision 20 of RD 1155/2024). Includes requirements, required documentation, procedure and deadlines.",
+      "download": "Download PDF"
+    },
+    "officialForm": {
+      "title": "Official form EX-31 (editable)",
+      "description": "Official EX-31 application form for the residence authorization due to exceptional circumstances for arraigo (international protection applicants, AP 20). Editable PDF that must be filled in and signed before submitting the application.",
+      "download": "Download form"
+    },
+    "officialFormEx32": {
+      "title": "Official form EX-32 (extraordinary arraigo)",
+      "description": "Official EX-32 application form for the residence authorization due to exceptional circumstances for extraordinary arraigo (Additional Provision 21 of RD 1155/2024). Fill it in and sign it before submitting the application.",
+      "download": "Download form"
+    }
+  },
+  "calendar": {
+    "title": "Key Dates and Deadlines",
+    "subtitle": "Keep these important dates in mind",
+    "date1": {
+      "date": "April 16, 2026",
+      "title": "Online submission begins",
+      "desc": "The period to submit applications online opens."
+    },
+    "date2": {
+      "date": "April 20, 2026",
+      "title": "In-person appointments begin",
+      "desc": "In-person appointments at offices begin."
+    },
+    "date3": {
+      "date": "June 30, 2026",
+      "title": "Application deadline",
+      "desc": "Last day to submit your application. Don't wait until the last moment!"
+    },
+    "appointmentLink": "Request an appointment",
+    "appointmentInfo": "Visit the Ministry of Inclusion, Social Security and Migration website to request your appointment.",
+    "warning": "⚠️ Deadlines are strict. Prepare your documents in advance."
+  },
+  "nav": {
+    "home": "Home",
+    "wizard": "Assessment",
+    "checklist": "Documents",
+    "calendar": "Deadlines",
+    "resources": "Resources"
+  },
+  "resources": {
+    "title": "Help resources",
+    "description": "Videos and informational materials about the 2026 Extraordinary Regularization.",
+    "videoTitle": "Informational video",
+    "videoDescription": "Explanatory video about the regularization process.",
+    "officialLinksTitle": "Official Links",
+    "links": {
+      "mercurio": "Mercurio Platform (Online procedures)",
+      "citaPrevia": "Online Appointment (Cita Previa)",
+      "portalInclusion": "Ministry Portal (Information)",
+      "info060": "060 Information line"
+    },
+    "valencia": {
+      "title": "Accredited Collaborative Entities (Valencia)",
+      "subtitle": "Electronic Registry of Immigration — Application Support",
+      "ngo1": { "name": "ASOCIACIÓN ALBA", "url": "https://www.asociacionalba.org/" },
+      "ngo2": { "name": "ASOCIACIÓN JOVESÓLIDES", "url": "https://jovesolides.org/" },
+      "ngo3": { "name": "ASOCIACIÓN POR TI MUJER", "url": "https://asociacionportimujer.org/" },
+      "ngo4": { "name": "ASOCIACION RUMIÑAHUI", "url": "https://www.ruminahui.org/" },
+      "ngo5": { "name": "CDR ALT MAESTRAT", "url": "https://www.cdraltmaestrat.org/" },
+      "ngo6": { "name": "CDR LA SAFOR", "url": "https://cdrlasafor.org/" },
+      "ngo7": { "name": "CEAR (Refugee Aid Commission)", "url": "https://www.cear.es/" },
+      "ngo8": { "name": "ESPAI OBERT EL MARÍTIM", "url": "https://www.espaiobertelmaritim.com/" },
+      "ngo9": { "name": "FUNDACIÓN CEPAIM", "url": "https://www.cepaim.org/" },
+      "ngo10": { "name": "KOLECTIVO JOVENES PARKE", "url": "https://kolectivosparke.org/" },
+      "ngo11": { "name": "PSICÓLOGOS SIN FRONTERAS", "url": "https://psicologassinfronteras.org/" },
+      "ngo12": { "name": "SERVICIO JESUITA A MIGRANTES", "url": "https://sjme.org/" }
+    },
+    "tutorial": {
+      "title": "Step-by-Step Guide: Mercurio",
+      "subtitle": "How to submit your application online",
+      "step1": { "title": "1. Access", "desc": "Enter with your Digital Certificate or Cl@ve system." },
+      "step2": { "title": "2. Selection", "desc": "Choose 'Initial Application' and look for DA 21ª." },
+      "step3": { "title": "3. Documentation", "desc": "Upload your PDFs (Passport, Criminal Records, Registry)." },
+      "step4": { "title": "4. Receipt", "desc": "Sign with AutoFirma and DOWNLOAD the proof of submission." }
+    }
+  },
+  "appointment": {
+    "title": "Request appointment via form",
+    "description": "Basic steps to request your appointment and submit the documentation for the 2026 Extraordinary Regularization.",
+    "step1": {
+      "title": "1. Download the official form",
+      "description": "Download form EX-31 (international protection applicants, AP 20) or EX-32 (extraordinary arraigo, AP 21) from the Documents section."
+    },
+    "step2": {
+      "title": "2. Fill in and sign the form",
+      "description": "Complete all fields of the editable PDF, check that your personal details match your passport and sign the document."
+    },
+    "step3": {
+      "title": "3. Request your appointment",
+      "description": "Book your appointment in person at the authorized offices (Immigration, Post Office, Social Security) or online through the Ministry's electronic site (Mercurio)."
+    },
+    "step4": {
+      "title": "4. Submit the documentation",
+      "description": "Attend your appointment with the signed form, copy and original of your passport, criminal record certificate, proof of fee payment (form 790 code 052) and all other required documents."
+    },
+    "warning": "Remember: the deadline to submit the application ends on June 30, 2026. Prepare your documents in advance."
+  },
+  "common": {
+    "back": "Back",
+    "resources": "Resources"
+  }
+}
