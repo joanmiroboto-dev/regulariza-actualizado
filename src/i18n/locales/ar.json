@@ -132,26 +132,80 @@
     "valencia": {
       "title": "الكيانات المتعاونة المعتمدة (فالنسيا)",
       "subtitle": "السجل الإلكتروني للهجرة — دعم الإجراءات",
-      "ngo1": { "name": "ASOCIACIÓN ALBA", "url": "https://www.asociacionalba.org/" },
-      "ngo2": { "name": "ASOCIACIÓN JOVESÓLIDES", "url": "https://jovesolides.org/" },
-      "ngo3": { "name": "ASOCIACIÓN POR TI MUJER", "url": "https://asociacionportimujer.org/" },
-      "ngo4": { "name": "ASOCIACION RUMIÑAHUI", "url": "https://www.ruminahui.org/" },
-      "ngo5": { "name": "CDR ALT MAESTRAT", "url": "https://www.cdraltmaestrat.org/" },
-      "ngo6": { "name": "CDR LA SAFOR", "url": "https://cdrlasafor.org/" },
-      "ngo7": { "name": "CEAR (Refugee Aid Commission)", "url": "https://www.cear.es/" },
-      "ngo8": { "name": "ESPAI OBERT EL MARÍTIM", "url": "https://www.espaiobertelmaritim.com/" },
-      "ngo9": { "name": "FUNDACIÓN CEPAIM", "url": "https://www.cepaim.org/" },
-      "ngo10": { "name": "KOLECTIVO JOVENES PARKE", "url": "https://kolectivosparke.org/" },
-      "ngo11": { "name": "PSICÓLOGOS SIN FRONTERAS", "url": "https://psicologassinfronteras.org/" },
-      "ngo12": { "name": "SERVICIO JESUITA A MIGRANTES", "url": "https://sjme.org/" }
+      "ngo1": {
+        "name": "ASOCIACIÓN ALBA",
+        "url": "https://www.asociacionalba.org/"
+      },
+      "ngo2": {
+        "name": "ASOCIACIÓN JOVESÓLIDES",
+        "url": "https://jovesolides.org/"
+      },
+      "ngo3": {
+        "name": "ASOCIACIÓN POR TI MUJER",
+        "url": "https://asociacionportimujer.org/"
+      },
+      "ngo4": {
+        "name": "ASOCIACION RUMIÑAHUI",
+        "url": "https://www.ruminahui.org/"
+      },
+      "ngo5": {
+        "name": "CDR ALT MAESTRAT",
+        "url": "https://www.cdraltmaestrat.org/"
+      },
+      "ngo6": {
+        "name": "CDR LA SAFOR",
+        "url": "https://cdrlasafor.org/"
+      },
+      "ngo7": {
+        "name": "CEAR (Refugee Aid Commission)",
+        "url": "https://www.cear.es/"
+      },
+      "ngo8": {
+        "name": "ESPAI OBERT EL MARÍTIM",
+        "url": "https://www.espaiobertelmaritim.com/"
+      },
+      "ngo9": {
+        "name": "FUNDACIÓN CEPAIM",
+        "url": "https://www.cepaim.org/"
+      },
+      "ngo10": {
+        "name": "KOLECTIVO JOVENES PARKE",
+        "url": "https://kolectivosparke.org/"
+      },
+      "ngo11": {
+        "name": "PSICÓLOGOS SIN FRONTERAS",
+        "url": "https://psicologassinfronteras.org/"
+      },
+      "ngo12": {
+        "name": "SERVICIO JESUITA A MIGRANTES",
+        "url": "https://sjme.org/"
+      },
+      "ngo13": {
+        "name": "ASOCIACIÓN INTERCULTURAL CANDOMBE",
+        "url": "https://candombe.org.es",
+        "address": "Calle Brasil 38, 46018 Valencia",
+        "phone": "96 384 33 39 / 603 878 392"
+      }
     },
     "tutorial": {
       "title": "Step-by-Step Guide: Mercurio",
       "subtitle": "How to submit your application online",
-      "step1": { "title": "1. Access", "desc": "Enter with your Digital Certificate or Cl@ve." },
-      "step2": { "title": "2. Selection", "desc": "Choose 'Solicitud Inicial' and search for DA 21ª." },
-      "step3": { "title": "3. Documentation", "desc": "Upload your PDFs (Passport, Criminal Records, Registry)." },
-      "step4": { "title": "4. Receipt", "desc": "Sign and DOWNLOAD the proof of submission." }
+      "step1": {
+        "title": "1. Access",
+        "desc": "Enter with your Digital Certificate or Cl@ve."
+      },
+      "step2": {
+        "title": "2. Selection",
+        "desc": "Choose 'Solicitud Inicial' and search for DA 21ª."
+      },
+      "step3": {
+        "title": "3. Documentation",
+        "desc": "Upload your PDFs (Passport, Criminal Records, Registry)."
+      },
+      "step4": {
+        "title": "4. Receipt",
+        "desc": "Sign and DOWNLOAD the proof of submission."
+      }
     }
   },
   "appointment": {

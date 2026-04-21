@@ -108,10 +108,24 @@ const ResourcesPage = ({ onBack }: ResourcesPageProps) => {
           </div>
           
           <div className="grid gap-3 sm:grid-cols-2">
-            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((num) => (
+            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13].map((num) => {
+              const nameKey = `resources.valencia.ngo${num}.name`;
+              const addressKey = `resources.valencia.ngo${num}.address`;
+              const phoneKey = `resources.valencia.ngo${num}.phone`;
+              
+              const address = t(addressKey);
+              const phone = t(phoneKey);
+              
+              return (
               <div key={num} className="p-4 rounded-xl border border-border bg-card hover:border-primary/20 transition-all flex flex-col justify-between gap-3">
                 <div className="space-y-1">
-                  <h3 className="font-semibold text-xs text-foreground uppercase tracking-wider">{t(`resources.valencia.ngo${num}.name`)}</h3>
+                  <h3 className="font-semibold text-xs text-foreground uppercase tracking-wider">{t(nameKey)}</h3>
+                  {address !== addressKey && (
+                    <p className="text-[11px] text-muted-foreground leading-tight">{address}</p>
+                  )}
+                  {phone !== phoneKey && (
+                    <p className="text-[11px] text-muted-foreground leading-tight">{phone}</p>
+                  )}
                 </div>
                 <a
                   href={t(`resources.valencia.ngo${num}.url`)}
@@ -126,7 +140,8 @@ const ResourcesPage = ({ onBack }: ResourcesPageProps) => {
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
-            ))}
+              );
+            })}
           </div>
         </motion.div>
 
